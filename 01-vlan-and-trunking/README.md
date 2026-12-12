@@ -8,7 +8,8 @@ The objective is to understand how VLANs divide a Layer 2 network into separate 
 
 ## Network Topology
 
-![VLAN and Trunking Topology](topology.png)
+<img width="395" height="197" alt="Screenshot 2026-12-12 024537" src="https://github.com/user-attachments/assets/537911c8-083e-438e-b110-3c81651c20b8" />
+
 
 ## Network Devices
 
